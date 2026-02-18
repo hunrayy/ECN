@@ -1,0 +1,295 @@
+/* .about-hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;       
+  justify-content: flex-start;
+  padding: 0 5%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0,0,0,0.85)),
+    url("/about/landingimage.jpg");
+
+  background-size: cover;
+  background-position: center;
+  text-align: left;
+} */
+
+.about-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 5%;
+  overflow: hidden; /* important */
+  background-color: black;
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 70vh;
+  }
+}
+
+/* .hero-content {
+  max-width: 750px;
+} */
+
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0,0,0,0.85)),
+              url("/about/landingimage.jpg");
+  background-size: cover;
+  background-position: center;
+
+  transform: scale(0.6);   /* starts small */
+  opacity: 0;              /* starts invisible */
+
+  animation: heroZoom 1.8s ease-out forwards;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+
+@keyframes heroZoom {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+.subtitle {
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #deab4d;
+  margin-bottom: 15px;
+}
+
+.main-heading {
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+.main-heading span {
+  color: #d4af37;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #f1f1f1;
+}
+
+/* 🔥 RESPONSIVENESS */
+@media (max-width: 992px) {
+  .main-heading {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 0 20px;
+    align-items: center;
+  }
+
+  .main-heading {
+    font-size: 2.2rem;
+  }
+
+  .about-text {
+    font-size: 1rem;
+  }
+
+  .subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* SECTION BACKGROUND */
+.purpose-section {
+  /* background: linear-gradient(to bottom, #000000, #111111); */
+  /* background-color: red; */
+  position: relative;
+}
+
+/* SECTION TITLE */
+.section-title {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+.gold-divider {
+  width: 80px;
+  height: 4px;
+  background: #d4af37;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+/* GOLD TEXT */
+.gold-text {
+  color: #d4af37;
+}
+
+/* LUXURY CARD */
+.luxury-card {
+  /* background: rgba(255, 255, 255, 0.04); */
+  background: black;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Gold accent line on top */
+.luxury-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #d4af37;
+}
+
+/* Hover effect */
+.luxury-card:hover {
+  transform: translateY(-10px);
+  border-color: #d4af37;
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+}
+
+/* Paragraph styling */
+.luxury-card p {
+  color: #dcdcdc;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .luxury-card {
+    padding: 2rem !important;
+  }
+
+  .luxury-card:hover {
+    transform: none; /* avoid jump on mobile */
+  }
+}
+
+
+
+
+
+
+
+
+/* VALUES LIST */
+.values-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.values-list li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 18px;
+  font-size: 1.05rem;
+  color: #dcdcdc;
+  line-height: 1.6;
+}
+
+/* Custom Gold Bullet */
+.values-list li::before {
+  content: "●";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: #d4af37;
+  font-size: 14px;
+}
+
+/* Optional subtle hover */
+.values-list li:hover {
+  color: #ffffff;
+  transition: 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* STAND CARDS */
+.stand-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(212,175,55,0.3);
+  transition: 0.4s ease;
+}
+
+.stand-card:hover {
+  transform: translateY(-8px);
+  border-color: #d4af37;
+}
+
+/* IMPACT SECTION */
+.impact-section {
+  /* background: linear-gradient(135deg, #000000, #111111); */
+
+}
+

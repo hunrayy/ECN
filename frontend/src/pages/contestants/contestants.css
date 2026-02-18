@@ -1,0 +1,119 @@
+/* Hero Section */
+.contestants-hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
+              url("/about/landingimage.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  min-height: 50vh;
+}
+
+/* .contestants-title {
+    padding-top: 100px;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+} */
+.contestants-title {
+    padding-top: 100px;
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  word-wrap: break-word; /* ensures long text wraps */
+  overflow-wrap: break-word; /* same effect, better browser support */
+  max-width: 100%; /* prevents exceeding container */
+}
+
+
+.contestants-title span {
+  color: #d4af37;
+}
+
+.contestants-subtitle {
+  font-size: 1.1rem;
+  color: #f1f1f1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contestants-hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.85)),
+              url("/about/landingimage.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 80px 20px;
+}
+
+.contestants-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.contestants-title span {
+  color: #d4af37;
+}
+
+.contestants-subtitle {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+  color: #f1f1f1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contestants-listings-container {
+  position: relative;
+  /* z-index: 10; */
+  z-index: 1;
+  background-color: black;
+  color: white;
+  /* margin-top: 100vh; */
+  padding: 4rem 1rem;
+  overflow-x: hidden; /* ✅ prevents horizontal scroll */
+  box-sizing: border-box;
+}
